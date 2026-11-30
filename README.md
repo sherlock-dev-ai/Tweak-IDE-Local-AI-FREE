@@ -1,276 +1,177 @@
 <p align="center">
-  <img src="./logo.png" alt="TWEAK IDE Logo" width="128" height="128" style="border-radius: 24px; box-shadow: 0 8px 32px rgba(56, 189, 248, 0.25);" />
+  <img src="./logo.png" alt="TWEAK IDE Logo" width="120" height="120" style="border-radius: 24px;" />
 </p>
 
-<h1 align="center">TWEAK IDE</h1>
+<h1 align="center">TWEAK IDE <span style="font-size: 0.55em; color: #38BDF8;">v1.2.2</span></h1>
 
 <p align="center">
-  <strong>The First Ever Offline AI IDE</strong><br>
-  The High-Performance, Privacy-First Development Environment Built for 100% Offline AI Coding Agents, Jupyter Notebooks, Monaco Editor, and Autonomous Verified Engineering.
-</p>
-
-<p align="center">
-  <a href="#-installation"><img src="https://img.shields.io/badge/Release-v0.1.0-0ea5e9?style=flat-square&logo=windows" alt="Version 0.1.0" /></a>
-  <a href="#-the-first-ever-offline-ai-ide"><img src="https://img.shields.io/badge/First%20Ever-Offline%20AI%20IDE-orange?style=flat-square&logo=cpu" alt="First Ever Offline AI IDE" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License MIT" /></a>
-  <a href="docs/SCREENSHOTS.md"><img src="https://img.shields.io/badge/Screenshots-20%20Verified-emerald?style=flat-square" alt="20 Verified Screenshots" /></a>
-  <a href="https://ollama.com"><img src="https://img.shields.io/badge/AI%20Runtime-Ollama%20Local-purple?style=flat-square" alt="Ollama Local" /></a>
-  <a href="https://huggingface.co"><img src="https://img.shields.io/badge/AI%20Cloud-Hugging%20Face-yellow?style=flat-square" alt="Hugging Face" /></a>
+  <strong>10.1+ Billion Free Cloud Tokens/Month · 100% Offline Local AI · Native Jupyter Notebooks · Visual Desktop Control</strong><br>
+  <em>The Sovereign, Zero-Subscription AI IDE Built for Speed, Privacy, and Autonomous Engineering.</em>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sherlock-dev-ai/Tweak-IDE-Local-AI-FREE/releases/download/v0.1.0/Tweak.IDE.Setup.0.1.0.exe">
-    <img src="https://img.shields.io/badge/Download%20for%20Windows-Installer%20(.exe)-0284c7?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" />
+  <a href="https://github.com/sherlock-dev-ai/Tweak-IDE-Local-AI-FREE/releases/tag/v1.2.2"><img src="https://img.shields.io/badge/Release-v1.2.2-0ea5e9?style=flat-square&logo=github" alt="Release v1.2.2" /></a>
+  <a href="#-free-cloud-llm-101-billion-free-tokens"><img src="https://img.shields.io/badge/Free%20Cloud%20AI-10.1B%2B%20Tokens%2Fmo-10b981?style=flat-square&logo=cloudflare" alt="10.1B+ Free Cloud Tokens" /></a>
+  <a href="https://ollama.com"><img src="https://img.shields.io/badge/Local%20AI-Ollama%20Offline-8b5cf6?style=flat-square&logo=ollama" alt="Ollama Offline" /></a>
+  <a href="https://discord.com/invite/5ZBsasgryX"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Join Community Discord" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square" alt="License MIT" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sherlock-dev-ai/Tweak-IDE-Local-AI-FREE/releases/download/v1.2.2/Tweak.IDE.Setup.1.2.2.exe">
+    <img src="https://img.shields.io/badge/Download%20Tweak%20IDE%20v1.2.2-Windows%20Installer%20(.exe)-0284c7?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer v1.2.2" />
+  </a>
+  &nbsp;
+  <a href="https://discord.com/invite/5ZBsasgryX">
+    <img src="https://img.shields.io/badge/Join%20Community-Discord%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Community Discord" />
   </a>
 </p>
 
 ---
 
-## 📌 Introduction
+## ⚡ Why TWEAK IDE?
 
-Modern software development demands both powerful AI pair-programming and uncompromising source code privacy. Many modern coding tools require streaming your intellectual property to closed third-party servers. 
+Most modern AI editors lock your best coding models behind **$20/month subscriptions**, strict token caps, or forced cloud telemetry.
 
-**TWEAK IDE** is the **first ever offline AI IDE** designed from the ground up for total sovereignty. It delivers a fast desktop environment powered by Electron and Monaco, combined with **100% offline, private LLM execution** via local Ollama runtimes and optional Hugging Face cloud inference. With integrated Jupyter-style computational notebooks, automated Python toolchain detection, visual Git source control, and a real-time agent verification lifecycle, TWEAK IDE gives developers the autonomy of modern AI without sending a single line of code outside their machine.
-
----
-
-## 📸 Application Preview
-
-### 🏠 Main Page (Welcome Screen)
-<p align="center">
-  <img src="docs/screenshots/welcome-screen.png" alt="Tweak IDE Welcome Screen" width="94%" />
-  <br>
-  <em>The starting welcome screen featuring quick workspace launcher, recent project cards, and environment toggles.</em>
-</p>
-
-#### 🔍 Welcome Screen Key Features:
-- **Global Command Palette (`Ctrl + P`):** Quick-open search bar in the header to search files and trigger editor commands instantly.
-- **Dual IDE / Notebook Mode Switcher:** Dedicated `[</> IDE]` and `[📓 Notebook]` header toggles to switch between Monaco editing and Jupyter notebooks with one click.
-- **Full Standard Application Menu Bar:** Standard desktop menus (`File`, `Edit`, `Selection`, `View`, `Go`, `Run`, `Terminal`, `AI`, `Help`) including dedicated `AI` agent controls.
-- **Primary Workflows:**
-  - `New File` — Creates an empty source file on disk with automatic language detection.
-  - `Open File` — Opens an individual source file from disk.
-  - `Open Folder` — Loads a project directory into the sidebar explorer tree.
-  - `Clone Repository` — Clones any Git repository URL directly into a local workspace.
-  - `New Workspace` — Sets up an isolated project workspace folder.
-- **Explore Tweak Environments Hub:** Six modular runtime tiles:
-  - `Local AI Agent` — Autonomous planning, file diffs, and verification.
-  - `Python Notebooks` — Persistent background kernel with variable inspection and charts.
-  - `Extension Ecosystem` — Universal language servers, themes, and debuggers.
-  - `Integrated Terminal` — Multi-tab PowerShell, Command Prompt, and Git Bash with Up-Arrow recall.
-  - `Browser Preview` — Built-in Chromium web preview with live reload synchronization.
-  - `Git Integration` — Visual source control, staging, diffs, and commits.
-- **Live Status & AI Telemetry:**
-  - `● Ollama Online` real-time connection status pill.
-  - Active model indicator (`qwen2.5:3b`).
-  - Diagnostic error & warning monitor (`0 ⚠️ 0 ❌`).
-  - Inline AI autocomplete toggle (`Cursor Tab`).
-  - Interactive onboarding tour launcher (`Tour`).
-
-### 📁 Workspace Landing (After Choosing a Folder)
-<p align="center">
-  <img src="docs/screenshots/workspace-folder-landing.png" alt="Workspace Landing Page After Choosing a Folder" width="94%" />
-  <br>
-  <em>The project landing page immediately after opening a folder, displaying project files and rapid-action launch tiles.</em>
-</p>
-
-#### 🔍 Workspace Landing Key Features:
-- **7-Icon Activity Bar:** Rapid navigation between *Explorer*, *Global Search*, *Source Control*, *Run & Debug*, *Extensions*, *Settings*, and the *AI Assistant*.
-- **Dedicated `NOTEBOOKS` Tree Section:** Separated explorer section that auto-indexes all `.ipynb` notebook files with quick-create `+` and refresh actions.
-- **Project Landing Dashboard:** Shows active project name (`demo-project`) and exact local filesystem directory path.
-- **Rapid Action Toolbar:** Direct launch buttons for `+ New File`, `✨ AI Agent`, `>_ Terminal`, and `🌐 Browser Preview`.
-- **Project Files Interactive Table:** Discovered workspace files listed with file-type icons and individual **"Open"** buttons for immediate editor access.
-
-### 💻 Main IDE Workspace & Code Editor
-<p align="center">
-  <img src="docs/screenshots/code-editor.png" alt="Tweak IDE Code Editor" width="94%" />
-  <br>
-  <em>The unified TWEAK IDE workspace with file explorer, Monaco editor, tab bar, and system status telemetry.</em>
-</p>
+**TWEAK IDE v1.2.2** gives you **both worlds completely free**:
+- **☁️ Free Cloud Mode (Default — 10.1+ Billion Free Tokens/Month):** Powered by **FreeLLMAPI** (`kilo-auto/free`, NVIDIA Nemotron 3.5 Super VL, Nemotron 3 Ultra 550B, Nemotron 3.5 Lightning, ERNIE 5.5 Flash, OpenRouter Free) with **zero API key setup** and automatic multi-model failover.
+- **🦙 Local Offline Mode (100% Private):** Flip the **[Cloud | Local]** toggle in 1 click to run **Ollama** (`Qwen 2.5 Coder`, `DeepSeek R1`, `Llama 3.2`, `Qwen3-VL`) completely offline on your own hardware — zero code ever leaves your machine.
 
 ---
 
-## ✨ Implemented Core Features
+## 🏆 TWEAK IDE vs Other AI IDEs
 
-### 🤖 Local-First AI Coding Assistant & Dual Chat
-- **Private Local Execution:** Native support for local Ollama models (`qwen2.5-coder:7b`, `deepseek-r1:7b`, `llama3.2:3b`, `phi-3.5-mini`, etc.). Zero telemetry or code transmission to outside servers.
-- **Dual Chat Evaluation:** Side-by-side prompt benchmarking to compare generations between two local or remote models simultaneously.
-- **Smart Context Ingestion:** Multi-file workspace understanding with targeted code diff generation.
+| Feature | **TWEAK IDE v1.2.2** | **Cursor** | **Windsurf** | **VS Code + Copilot** | **Trae** |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Price** | **$0 Forever (Free)** | $20 / month | $15 / month | $10 / month | Free (Rate-limited) |
+| **Free Cloud Token Pool** | **10.1B+ Tokens / mo (Zero Config)** | 500 fast reqs (Paid) | Credits capped | Capped free tier | Cloud queue limits |
+| **100% Offline Local AI** | **Built-in Ollama + Auto-Daemon** | Manual proxy / limited | ❌ No | ❌ Limited | ❌ Cloud only |
+| **1-Click `[Cloud \| Local]` Toggle** | **✅ Instant Header Switch** | ❌ No | ❌ No | ❌ No | ❌ No |
+| **Dual Side-by-Side AI Chat** | **✅ Built-in Benchmarking** | ❌ No | ❌ No | ❌ No | ❌ No |
+| **Native Jupyter `.ipynb` + Variables** | **✅ Full-Width + Variable Inspector** | Extension needed | Extension needed | Extension needed | Extension needed |
+| **Desktop Control Visual Agent (Beta)** | **✅ Screen Vision + App Automation** | ❌ No | ❌ No | ❌ No | ❌ No |
+| **1-Click Cloud Hosting & Dev Tunnels** | **✅ 6 Hosts + MS Dev Tunnels** | ❌ No | ❌ No | Partial (Tunnels) | ❌ No |
+| **In-App GitHub Updater** | **✅ 1-Click Update Ready** | Auto-update | Auto-update | Auto-update | Auto-update |
+| **Privacy & Source Sovereignty** | **✅ 100% Local-First, Zero Lock-in** | Cloud-dependent | Cloud-dependent | Cloud-dependent | Cloud-dependent |
 
-### 🛡️ Real-Time Agent Task Lifecycle & Verification
-- **5-Stage Verification Protocol:** Autonomous plan generation, file inspection, syntax verification, unit test execution, and completion reporting.
-- **Unified Diff Review:** Visual inline diffs with granular single-file and bulk `Accept All` / `Reject All` controls.
-- **One-Click Revert:** Instant rollback mechanisms for safe agentic code changes.
+---
 
+## ☁️ Free Cloud LLM (10.1+ Billion Free Tokens) & Local Toggle
+
+TWEAK IDE integrates the **FreeLLMAPI** free-tier routing architecture right out of the box:
+
+- **Default Cloud Mode:** Fresh installs start in **Cloud** mode automatically — chat, generate code, and run multi-file edits immediately without needing a GPU or downloading multi-GB weights.
+- **10.1B+ Monthly Free Token Pool:** Access free models including:
+  - `FreeLLM Auto Router` (`kilo-auto/free`) — automatically routes across healthy free endpoints
+  - `NVIDIA Nemotron 3.5 Super VL` (Multimodal + Coding)
+  - `NVIDIA Nemotron 3 Ultra 550B` (Flagship Reasoning & Architecture)
+  - `NVIDIA Nemotron 3.5 Lightning` (Ultra-low latency)
+  - `Baidu ERNIE 5.5 Flash` & `OpenRouter Free`
+- **Automatic Failover:** If an endpoint hits a rate limit (`429`) or transient error, TWEAK IDE automatically fails over to the next healthy free model mid-request.
+- **Custom FreeLLMAPI Router Support:** Have your own self-hosted FreeLLMAPI server (`http://localhost:3001/v1`)? Configure your URL and `freellmapi-...` key in the Model Selector's **Cloud Free** tab.
+- **1-Click `[Cloud | Local]` Toggle:** Switch seamlessly between **Cloud** and **Local (Ollama)** directly from the AI Assistant header.
+
+---
+
+## 📸 Latest Application Screenshots
+
+### 🏠 Welcome Screen & Workspace Launcher
 <p align="center">
-  <img src="docs/screenshots/agent-activity-feed.png" alt="Real-Time Agent Activity Feed" width="94%" />
+  <img src="docs/screenshots/welcome-screen.png" alt="Tweak IDE Welcome Screen" width="92%" />
   <br>
-  <em>Autonomous agent task lifecycle showing verified regression suites and unified file diffs.</em>
+  <em>Clean dark workspace launcher with quick open, repository cloning, mode switcher, and in-app updater.</em>
 </p>
 
-### 🧠 Model Hub & Hugging Face Provider Integration
-- **Model Hub:** Interactive catalog to search, install, pause, or switch local models with progress feedback.
-- **Hugging Face Cloud Inference:** Connect remote models with masked, encrypted token storage for hybrid local/cloud workflows.
-- **Zero Configuration Fallback:** Automatic health checks with actionable diagnosis when local runtimes are offline.
-
+### 💻 Main Code Editor, Diff Review & AI Coding Agent
 <p align="center">
-  <img src="docs/screenshots/model-manager.png" alt="Model Hub & Engine Manager" width="94%" />
+  <img src="docs/screenshots/code-editor.png" alt="Tweak IDE Code Editor" width="92%" />
   <br>
-  <em>Integrated Model Hub offering one-click model downloads and local inference management.</em>
+  <em>Monaco Editor with multi-tab editing, Explorer, Integrated Terminal, and AI Assistant.</em>
 </p>
 
-### 📓 Interactive Jupyter-Style Python Notebooks
-- **Persistent Kernel Execution:** Run `.ipynb` notebook files with cell-by-cell execution, code formatting, and markdown rendering.
-- **Live Variable Inspector:** Real-time memory inspection table tracking dataframes, NumPy arrays, tensors, and primitive values.
-- **Switch Modes Seamlessly:** Single-click toggle between standard IDE code editing and interactive notebook exploration.
-
 <p align="center">
-  <img src="docs/screenshots/notebook.png" alt="Interactive Python Notebook" width="94%" />
+  <img src="docs/screenshots/diff-review.png" alt="Inline Diff Review & AI Agent" width="92%" />
   <br>
-  <em>Interactive notebook environment with live Variable Inspector tracking arrays and DataFrames.</em>
+  <em>Inline green/red diff proposals with Accept/Reject controls and real-time task verification.</em>
 </p>
 
-### ⚡ Monaco Code Editor & Developer Toolchains
-- **Industry-Standard Editing:** Full Monaco editor engine featuring multi-tab management, breadcrumbs, line numbers, and minimap.
-- **Python Environment Wizard:** Automatic discovery of system Python interpreters, virtual environments (`.venv`), and Conda environments.
-- **Integrated Terminal Multiplexing:** Multi-tab PowerShell, Command Prompt, and Git Bash support.
-- **Clean Output Runner:** Dedicated high-throughput execution channel showing program output without terminal escape noise.
-
+### 🤖 AI Assistant & Dual Side-by-Side Chat
 <p align="center">
-  <img src="docs/screenshots/developer-toolchains.png" alt="Python Toolchain Wizard" width="94%" />
+  <img src="docs/screenshots/ai-agent.png" alt="Tweak AI Assistant" width="46%" />
+  &nbsp;
+  <img src="docs/screenshots/dual-chat.png" alt="Dual Chat Benchmarking" width="46%" />
   <br>
-  <em>Auto-detected Python environments and virtual environment configuration.</em>
+  <em>Compare Cloud FreeLLMAPI models and Local Ollama models side-by-side in Dual Chat mode.</em>
 </p>
 
-### 🌿 Git Source Control & Built-in Web Browser Preview
-- **Visual Git Manager:** View staged changes, review modified files, stage/unstage lines, and commit with message generation.
-- **Embedded Browser Preview:** Live Chromium web tab synced to local preview servers (`http://localhost:4173`) for web applications.
-
+### 📓 Full-Width Jupyter Notebooks & Live Variable Inspector
 <p align="center">
-  <img src="docs/screenshots/browser-preview.png" alt="Built-in Browser Preview" width="94%" />
+  <img src="docs/screenshots/notebook.png" alt="Jupyter Notebook Mode" width="46%" />
+  &nbsp;
+  <img src="docs/screenshots/notebook-variables.png" alt="Notebook Variables Inspector" width="46%" />
   <br>
-  <em>Integrated Chromium browser preview displaying real-time web application output.</em>
+  <em>Full-width Colab-style Python notebooks with execution ticks (✓), collapsible outputs (&gt;), and live DataFrame inspection.</em>
+</p>
+
+### 🌐 Built-In Terminal, Dev Tunnels & 1-Click Cloud Hosting
+<p align="center">
+  <img src="docs/screenshots/integrated-terminal.png" alt="Integrated Terminal" width="31%" />
+  &nbsp;
+  <img src="docs/screenshots/ports-tunnels.png" alt="Ports and Microsoft Dev Tunnels" width="31%" />
+  &nbsp;
+  <img src="docs/screenshots/cloud-hosting.png" alt="1-Click Cloud Hosting" width="31%" />
+  <br>
+  <em>PowerShell/CMD/Git Bash terminal, instant public Dev Tunnels, and 1-click deploys to Netlify, Vercel, GitHub Pages, Cloudflare, Render & Railway.</em>
+</p>
+
+### 🎨 Obsidian OLED & Custom Themes
+<p align="center">
+  <img src="docs/screenshots/theme-obsidian.png" alt="Obsidian OLED Theme" width="92%" />
+  <br>
+  <em>Four built-in themes (Obsidian OLED, Midnight, Rose Quartz, Verdant) plus full custom token editor.</em>
 </p>
 
 ---
 
-## 🎨 Theme Gallery
+## 🆕 What's New in v1.2.2
 
-TWEAK IDE includes four developer-tailored themes:
-
-| Obsidian (OLED Pitch Black) | Rose Quartz |
-| :---: | :---: |
-| <img src="docs/screenshots/theme-obsidian.png" width="100%" alt="Obsidian Theme" /> | <img src="docs/screenshots/theme-rose-quartz.png" width="100%" alt="Rose Quartz Theme" /> |
-
-| Verdant (Forest Emerald) | Midnight (Deep Ocean) |
-| :---: | :---: |
-| <img src="docs/screenshots/theme-verdant.png" width="100%" alt="Verdant Theme" /> | <img src="docs/screenshots/theme-midnight.png" width="100%" alt="Midnight Theme" /> |
-
-*Explore all high-resolution captures in the [Full Screenshot Gallery](docs/SCREENSHOTS.md).*
+- **☁️ FreeLLMAPI Cloud Mode by Default (10.1B+ Free Tokens/Mo):** Instant zero-config cloud AI out of the box with `[Cloud | Local]` header toggle and automatic failover.
+- **🎨 Redesigned AI Assistant Header:** Clean 2-row header prevents title wrapping, displays friendly cloud model names, and keeps all controls accessible.
+- **📓 Notebook Enhancements:** Full-width responsive cell layout, `>` button to minimize/expand individual cell outputs, and green checkmarks (`✓`) next to executed cells.
+- **🔄 In-App Updater:** Built-in **Update** button in the TitleBar checks GitHub Releases and applies new installers in 1 click.
+- **💻 Terminal Backspace & Prompt Fix:** Eliminated double-backspace echoes (`2 4 6 8` glitch) and locked prompt boundaries so `PS C:\path>` cannot be deleted.
+- **🦙 Ollama `spawn EBUSY` Fix:** Safe stream flushing + OS process detection + Windows Shell launch for zero-error local Ollama setup.
+- **🖥️ Hardware-Aware Beta Lab (Desktop Control):** Dynamic GPU/VRAM detection for your PC, full-screen neon control perimeter, and balanced multi-app support (Blender, Unity, Unreal, Roblox Studio, OS).
 
 ---
 
-## 📦 Installation Guide
+## 📦 Installation (Windows)
 
-### Windows 10 / 11 (64-bit)
+1. Download the latest installer: **[`Tweak.IDE.Setup.1.2.2.exe`](https://github.com/sherlock-dev-ai/Tweak-IDE-Local-AI-FREE/releases/download/v1.2.2/Tweak.IDE.Setup.1.2.2.exe)**
+2. Run the one-click installer (no admin required).
+3. Start coding immediately with **Free Cloud AI** — or toggle to **Local** anytime to use Ollama offline!
 
-1. **Download the Official Installer:**
-   - [**Download Tweak.IDE.Setup.0.1.0.exe**](https://github.com/sherlock-dev-ai/Tweak-IDE-Local-AI-FREE/releases/download/v0.1.0/Tweak.IDE.Setup.0.1.0.exe)
+### Binary Verification (v1.2.2)
+- **File:** `Tweak.IDE.Setup.1.2.2.exe`
+- **Size:** `95.29 MB` (`99,914,987 bytes`)
+- **SHA-256:** `6B90F86D53EB6EECBCFED31641ED749DBA68474F9ED7CA0516505141BFA12D4A`
 
-2. **Run the Setup Wizard:**
-   - Open your **Downloads** folder and double-click `Tweak.IDE.Setup.0.1.0.exe`.
-   - *Or launch via PowerShell from any location:*
-     ```powershell
-     Start-Process "$HOME\Downloads\Tweak.IDE.Setup.0.1.0.exe"
-     ```
-   - Follow the setup wizard to install TWEAK IDE (defaults to `%LOCALAPPDATA%\Programs\Tweak IDE` with no admin rights required).
-   - Desktop and Start Menu shortcuts will be created automatically.
-
-3. **Verify Checksum (Optional):**
-   To verify cryptographic integrity in PowerShell from any directory:
-   ```powershell
-   Get-FileHash "$HOME\Downloads\Tweak.IDE.Setup.0.1.0.exe" -Algorithm SHA256
-   ```
-   *Expected SHA-256 Hash:*
-   ```
-   8C2E9A7AE0A6C5F257D51722DEB031CCF7C966FE79F9CD71FB3221392CC04140
-   ```
+```powershell
+Get-FileHash -Path ".\Tweak.IDE.Setup.1.2.2.exe" -Algorithm SHA256
+```
 
 ---
 
-## 💻 System Requirements
+## 💬 Community & Support
 
-| Specification | Minimum Requirement | Recommended (Local AI) |
-| :--- | :--- | :--- |
-| **Operating System** | Windows 10 64-bit (Build 19041+) / Windows 11 | Windows 11 64-bit |
-| **Processor** | 4-Core x86_64 CPU | 8-Core Intel Core i7 / AMD Ryzen 7 or higher |
-| **RAM** | 8 GB RAM | 16 GB - 32 GB RAM (for 7B/14B quantized models) |
-| **GPU** | Integrated Graphics | NVIDIA RTX 3060 / 4060 or better (CUDA support) |
-| **Disk Space** | 1.5 GB for IDE & toolchains | 20+ GB SSD space for local LLM weights |
-| **Python** | Python 3.9+ | Python 3.11+ with `numpy`, `pandas`, `pytest` |
+Have feedback, feature requests, or want to share what you built with Tweak IDE?
 
----
+<p align="center">
+  <a href="https://discord.com/invite/5ZBsasgryX">
+    <img src="https://img.shields.io/badge/Join%20Our%20Discord-https%3A%2F%2Fdiscord.com%2Finvite%2F5ZBsasgryX-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Community Invite" />
+  </a>
+</p>
 
-## 🚀 Getting Started
-
-### 1. Opening a Workspace
-- On the **Welcome Screen**, click **Open Folder** or press `Ctrl + O` to select any existing project directory.
-- TWEAK IDE will automatically scan the project tree and index local files.
-
-### 2. Using the Monaco Editor & Running Python
-- Click any file in the Explorer sidebar to open it.
-- To execute a Python script, click the **Run** button on the top toolbar or press `F5`. Clean execution outputs will stream to the bottom panel.
-
-### 3. Launching Interactive Notebooks
-- Click the **Notebook** switch button in the title bar or open any `.ipynb` file.
-- Use `Shift + Enter` to execute individual notebook cells.
-
-### 4. Setting up Local AI with Ollama
-1. Download and install [Ollama](https://ollama.com).
-2. Ensure Ollama is running (`ollama serve`).
-3. In TWEAK IDE, open the **Model Hub** (`Ctrl + Shift + M`) and click **Install** on your preferred coding model (e.g. `Qwen 2.5 Coder 7B`).
-4. Open the AI Assistant panel (`Ctrl + L`) and start pair-programming with full privacy.
-
----
-
-## ⌨️ Verified Keyboard Shortcuts
-
-| Shortcut | Action |
-| :--- | :--- |
-| `Ctrl + P` | Open Quick Open / Command Palette |
-| `Ctrl + L` | Toggle AI Coding Assistant Panel |
-| `Ctrl + \`` | Toggle Integrated Terminal Panel |
-| `Ctrl + B` | Toggle Left Sidebar |
-| `Ctrl + S` | Save Current File |
-| `Ctrl + Shift + S` | Save All Tabs |
-| `Ctrl + W` | Close Active Tab |
-| `F5` | Run Active Python File |
-| `Shift + Enter` | Execute Current Notebook Cell |
-| `Escape` | Dismiss Modals & Guided Tour |
-
----
-
-## 🔒 Security & Privacy
-
-- **Local Inference by Default:** Prompts and code snippets processed through local Ollama models never leave your computer.
-- **Masked Credentials:** Remote Hugging Face API keys are stored with masking and isolated from logs and telemetry.
-- **Explicit Approval Guard:** Code proposals and terminal commands require developer approval unless autonomous mode is explicitly authorized.
-
----
-
-## 🛠️ Troubleshooting
-
-### Ollama Runtime Offline Warning
-- **Symptom:** Status bar displays `Ollama Standby` or AI Assistant alerts that local Ollama is offline.
-- **Solution:** Verify that Ollama is installed and running by testing `http://127.0.0.1:11434` in your browser. Launch Ollama from your Start menu or run `ollama serve` in a terminal.
-
-### Python Interpreter Not Selected
-- **Symptom:** Terminal output displays interpreter warning.
-- **Solution:** Click the Python status pill on the bottom right or open the Command Palette (`Ctrl + P`) and select `Select Python Interpreter`. Choose any detected virtual environment or global interpreter.
-
----
-
-## 📄 License & Attribution
-
-TWEAK IDE is distributed under the [MIT License](LICENSE). 
-Monaco Editor is a trademark of Microsoft Corporation. Ollama is licensed under the MIT License.
+- **Discord Server:** [https://discord.com/invite/5ZBsasgryX](https://discord.com/invite/5ZBsasgryX)
+- **GitHub Issues:** [Report a bug or request a feature](https://github.com/sherlock-dev-ai/Tweak-IDE-Local-AI-FREE/issues)
+- **License:** [MIT License](LICENSE)
